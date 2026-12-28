@@ -1,3 +1,4 @@
+
 package StudentsManagementSystem.UserController;
 
 import org.springframework.beans.factory.annotation.Autowired;
@@ -6,6 +7,7 @@ import org.springframework.web.bind.annotation.RequestBody;
 import org.springframework.web.bind.annotation.RequestMapping;
 import org.springframework.web.bind.annotation.RestController;
 
+import StudentsManagementSystem.UserDTO.AdminRequest;
 import StudentsManagementSystem.UserDTO.LoginRequest;
 import StudentsManagementSystem.UserDTO.LoginResponse;
 import StudentsManagementSystem.UserDTO.UserRequest;
@@ -28,9 +30,9 @@ public class UserController {
     }
 
     @PostMapping("/register-admin")
-    public UserResponse registerAdmin(@Valid @RequestBody UserRequest userRequest) {
+    public UserResponse registerAdmin(@Valid @RequestBody AdminRequest adminRequest) {
 
-        return userServices.registerAdmin(userRequest);
+        return userServices.registerAdmin(adminRequest);
     }
 
     @PostMapping("/login")

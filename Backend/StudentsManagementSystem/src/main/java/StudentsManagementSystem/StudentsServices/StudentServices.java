@@ -87,7 +87,7 @@ public class StudentServices {
                     new ResourceNotFoundException(
                         "Student Not Found with id: " + id));
 
-        if (studentRepository.existsByEmail(studentRequest.getEmail())) {
+        if (!studentModel.getEmail().equals(studentRequest.getEmail()) && studentRepository.existsByEmail(studentRequest.getEmail())) {
             logger.warn("Student Already exists with this email: {}",
                     studentRequest.getEmail());
 

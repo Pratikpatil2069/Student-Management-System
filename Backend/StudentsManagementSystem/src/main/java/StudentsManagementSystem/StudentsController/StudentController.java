@@ -1,6 +1,5 @@
 package StudentsManagementSystem.StudentsController;
 
-import org.springframework.web.bind.annotation.CrossOrigin;
 
 
 
@@ -33,6 +32,7 @@ import StudentsManagementSystem.StudentsDTO.StudentCursorResponse;
 import StudentsManagementSystem.StudentsDTO.StudentRequest;
 import StudentsManagementSystem.StudentsDTO.StudentResponse;
 import StudentsManagementSystem.StudentsProjection.StudentNameAgeProjection;
+import org.springframework.web.bind.annotation.CrossOrigin;
 
 @CrossOrigin(origins = "http://localhost:5173")
 @RestController
